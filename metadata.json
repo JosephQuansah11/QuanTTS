@@ -1,0 +1,6 @@
+{
+  "name": "VoxLocal",
+  "description": "Local open-source Text-to-Speech (Kokoro-82M and MMS-VITS) and Speech-to-Text (OpenAI Whisper) studio running in your browser with zero cloud APIs.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
